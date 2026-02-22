@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌍 Voyage Explorer</h1>
+        <nav>
+            <a href="#destinations">Destinations</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Découvrez le monde avec nous</h2>
+        <p>Réservez vos voyages et explorez les plus belles destinations.</p>
+        <button onclick="alert('Fonction de réservation bientôt disponible !')">Réserver maintenant</button>
+    </section>
+
+    <section id="destinations">
+        <h2>Nos Destinations Populaires</h2>
+        <div class="cards">
+            <div class="card" onclick="showDestination('Paris')">
+                <img src="https://source.unsplash.com/400x250/?paris" alt="Paris">
+                <h3>Paris, France</h3>
+            </div>
+            <div class="card" onclick="showDestination('Tokyo')">
+                <img src="https://source.unsplash.com/400x250/?tokyo" alt="Tokyo">
+                <h3>Tokyo, Japon</h3>
+            </div>
+            <div class="card" onclick="showDestination('Maldives')">
+                <img src="https://source.unsplash.com/400x250/?maldives" alt="Maldives">
+                <h3>Maldives</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <form id="contactForm" onsubmit="return submitForm()">
+            <input type="text" id="name" placeholder="Votre nom" required>
+            <input type="email" id="email" placeholder="Votre email" required>
+            <textarea id="message" placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Voyage Explorer. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
